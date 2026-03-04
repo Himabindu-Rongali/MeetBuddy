@@ -1,0 +1,537 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MeetBuddy AI - Intelligent Meeting Notes Assistant</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="container nav-content">
+        <h2>MeetBuddy AI</h2>
+        <div class="nav-links">
+            <a href="#features">Features</a>
+            <a href="#existing">Existing System</a>
+            <a href="#unique">Why Us</a>
+            <a href="#workflow">Workflow</a>
+            <a href="#tech">Tech Stack</a>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="container">
+        <h1>Intelligent AI Meeting Notes Assistant</h1>
+        <p class="hero-description">
+            The Privacy-First AI Meeting Assistant & Note Taker.<br>
+Meetily records, transcribes, and summarizes meetings. Your meeting data shall never leaves your device. Offline, Private and Secure.
+        </p>
+        <button class="btn-primary btn-large" onclick="openRecorder()">Get Started</button>
+        <button class="btn-secondary btn-large">Documentation</button>
+    </div>
+</section>
+
+<!-- FEATURES -->
+<section id="features">
+    <div class="container">
+        <h2 class="section-title">Core Features</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <h3>Speech Recognition</h3>
+                <p>Uses Google Speech-to-Text API for accurate transcription.</p>
+            </div>
+            <div class="feature-card">
+                <h3>AI Summarization</h3>
+                <p>Generates structured summaries using OpenAI GPT models.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Action Items Extraction</h3>
+                <p>Identifies decisions, tasks, and key speakers.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Email Automation</h3>
+                <p>Automatically sends meeting notes to participants.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Cross Platform</h3>
+                <p>Works with Zoom, Meet, and Microsoft Teams.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Secure &amp; Private</h3>
+                <p>Temporary storage with secure local processing.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- EXISTING SYSTEM -->
+<section id="existing">
+    <div class="container">
+        <h2 class="section-title">Existing Systems &amp; Limitations</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <h3>Popular Tools</h3>
+                <p>Otter.ai, Fireflies.ai, Avoma, Microsoft Teams Copilot.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Limitations</h3>
+                <p>Privacy risks, subscription costs, contextual inaccuracies.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- WHY UNIQUE -->
+<section id="unique">
+    <div class="container">
+        <h2 class="section-title">What Makes MeetBuddy Unique?</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <h3>Local Agent</h3>
+                <p>Captures mic/system audio without platform dependency.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Context-Aware AI</h3>
+                <p>GPT models capture context, tone &amp; structured summaries.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Cost Effective</h3>
+                <p>Built using student/free API tiers.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Secure Data Handling</h3>
+                <p>Deletes temporary files after sending email.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- WORKFLOW -->
+<section id="workflow">
+    <div class="container">
+        <h2 class="section-title">How MeetBuddy Works</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <h3>1. Activate Agent</h3>
+                <p>User enables meeting assistant.</p>
+            </div>
+            <div class="feature-card">
+                <h3>2. Capture Audio</h3>
+                <p>Listens to meeting audio via microphone.</p>
+            </div>
+            <div class="feature-card">
+                <h3>3. Transcribe</h3>
+                <p>Google Speech API converts speech to text.</p>
+            </div>
+            <div class="feature-card">
+                <h3>4. Summarize</h3>
+                <p>OpenAI GPT generates summary &amp; key points.</p>
+            </div>
+            <div class="feature-card">
+                <h3>5. Email Notes</h3>
+                <p>Transcript &amp; summary emailed automatically.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- TECH STACK -->
+<section id="tech">
+    <div class="container">
+        <h2 class="section-title">Technology Stack</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <h3>Frontend</h3>
+                <p>React.js</p>
+            </div>
+            <div class="feature-card">
+                <h3>Backend</h3>
+                <p>Python</p>
+            </div>
+            <div class="feature-card">
+                <h3>AI Services</h3>
+                <p>Google Speech-to-Text &amp; OpenAI GPT</p>
+            </div>
+            <div class="feature-card">
+                <h3>Database</h3>
+                <p>SQLite / Local JSON Storage</p>
+            </div>
+            <div class="feature-card">
+                <h3>Deployment</h3>
+                <p>Google Cloud Platform / Render</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container">
+        <h3>MeetBuddy AI</h3>
+        <p>Final Year Project - Department of CSE (AI &amp; ML)</p>
+        <p>Team MeetAgents | Guided by M.S.R. Pavani</p>
+        <p>© 2026 MeetBuddy AI. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<!-- RECORDER MODAL -->
+<div class="recorder-overlay" id="recorderOverlay" onclick="closeRecorderOutside(event)">
+  <div class="recorder-window">
+
+    <!-- Window chrome -->
+    <div class="rw-titlebar">
+      <div class="rw-traffic">
+        <span class="rw-dot red" onclick="closeRecorder()"></span>
+        <span class="rw-dot yellow"></span>
+        <span class="rw-dot green"></span>
+      </div>
+      <span class="rw-title">MeetBuddy AI</span>
+      <div style="width:60px"></div>
+    </div>
+
+    <!-- Top settings bar -->
+    <div class="rw-settings-bar">
+      <div class="rw-model-wrapper" id="modelWrapper">
+        <button class="rw-setting-btn" onclick="toggleModelDropdown(event)">
+          <span class="rw-icon">&#9881;</span>
+          <span id="modelLabel">Model: Whisper Medium</span>
+          <span class="rw-chevron" id="modelChevron">&#8964;</span>
+        </button>
+        <div class="rw-model-dropdown" id="modelDropdown">
+          <div class="rw-model-option selected" onclick="selectModel('Whisper Medium', this)">Whisper Medium <span class="rw-model-badge">Recommended</span></div>
+          <div class="rw-model-option" onclick="selectModel('Whisper Large v3', this)">Whisper Large v3 <span class="rw-model-badge">Latest</span></div>
+          
+        </div>
+      </div>
+      <button class="rw-setting-btn"><span class="rw-icon">&#127908;</span> Devices</button>
+      <button class="rw-setting-btn"><span class="rw-icon">&#127760;</span> Language</button>
+    </div>
+
+    <!-- Body -->
+    <div class="rw-body">
+
+      <!-- Sidebar -->
+      <div class="rw-sidebar">
+        <button class="rw-sb-btn" title="New">&#9998;</button>
+        <button class="rw-sb-btn rw-sb-active" title="Home">&#8962;</button>
+        <button class="rw-sb-btn rw-sb-record" title="Record">&#9711;</button>
+        <button class="rw-sb-btn" title="History">&#128197;</button>
+        <div class="rw-sb-spacer"></div>
+        <button class="rw-sb-btn" title="Settings">&#9881;</button>
+        <button class="rw-sb-btn" title="Info">&#9432;</button>
+      </div>
+
+      <!-- Main panel -->
+      <div class="rw-main">
+
+        <!-- Status bar -->
+        <div class="rw-status-bar" id="statusBar">
+          <span class="rw-rec-dot" id="recDot"></span>
+          <span id="statusText">Ready to record</span>
+          <span class="rw-timer" id="timer">00:00</span>
+        </div>
+
+        <!-- Transcription area -->
+        <div class="rw-transcript-area" id="transcriptArea">
+          <div class="rw-listen-state" id="listenState">
+            <div class="rw-pulse-dot" id="pulseDot"></div>
+            <p class="rw-listen-title" id="listenTitle">Click record to start</p>
+            <p class="rw-listen-sub" id="listenSub">Your meeting will be transcribed live</p>
+          </div>
+          <div class="rw-transcript-lines" id="transcriptLines"></div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Bottom controls -->
+    <div class="rw-controls">
+      <button class="rw-ctrl-btn" id="pauseBtn" onclick="togglePause()" title="Pause" disabled>&#10074;&#10074;</button>
+      <button class="rw-ctrl-btn rw-ctrl-record" id="recordBtn" onclick="toggleRecord()" title="Record">
+        <span class="rw-record-inner" id="recordInner"></span>
+      </button>
+      <div class="rw-audio-bars" id="audioBars">
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script>
+// ── Recorder state ──────────────────────────────────────────────
+let recording = false;
+let paused    = false;
+let timerInterval = null;
+let seconds   = 0;
+let barsInterval  = null;
+
+// ── Whisper / MediaRecorder state ───────────────────────────────
+const FLASK_URL      = 'http://localhost:5000';
+const CHUNK_DURATION = 15000; // ms between Whisper calls
+let mediaRecorder    = null;
+let audioChunks      = [];
+let micStream        = null;
+let chunkTimeout     = null;
+
+// ── Open / Close ─────────────────────────────────────────────────
+function openRecorder() {
+  document.getElementById('recorderOverlay').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeRecorder() {
+  stopRecording();
+  document.getElementById('recorderOverlay').classList.remove('open');
+  document.body.style.overflow = '';
+}
+function closeRecorderOutside(e) {
+  if (e.target === document.getElementById('recorderOverlay')) closeRecorder();
+}
+
+// ── Model dropdown ──────────────────────────────────────────────
+function toggleModelDropdown(e) {
+  e.stopPropagation();
+  const dd = document.getElementById('modelDropdown');
+  const chevron = document.getElementById('modelChevron');
+  const open = dd.classList.toggle('open');
+  chevron.style.transform = open ? 'rotate(180deg)' : 'rotate(0deg)';
+}
+function selectModel(name, el) {
+  document.getElementById('modelLabel').textContent = 'Model: ' + name;
+  document.querySelectorAll('.rw-model-option').forEach(o => o.classList.remove('selected'));
+  el.classList.add('selected');
+  document.getElementById('modelDropdown').classList.remove('open');
+  document.getElementById('modelChevron').style.transform = 'rotate(0deg)';
+}
+document.addEventListener('click', function() {
+  const dd = document.getElementById('modelDropdown');
+  if (dd) {
+    dd.classList.remove('open');
+    document.getElementById('modelChevron').style.transform = 'rotate(0deg)';
+  }
+});
+
+// ── Timer ────────────────────────────────────────────────────────
+function startTimer() {
+  timerInterval = setInterval(() => {
+    if (!paused) {
+      seconds++;
+      const m = String(Math.floor(seconds / 60)).padStart(2,'0');
+      const s = String(seconds % 60).padStart(2,'0');
+      document.getElementById('timer').textContent = m + ':' + s;
+    }
+  }, 1000);
+}
+function resetTimer() {
+  clearInterval(timerInterval);
+  seconds = 0;
+  document.getElementById('timer').textContent = '00:00';
+}
+
+// ── Audio bars animation ─────────────────────────────────────────
+function startBars() {
+  const spans = document.querySelectorAll('.rw-audio-bars span');
+  barsInterval = setInterval(() => {
+    if (!paused) {
+      spans.forEach(s => {
+        const h = Math.random() * 18 + 4;
+        s.style.height = h + 'px';
+      });
+    }
+  }, 120);
+}
+function stopBars() {
+  clearInterval(barsInterval);
+  document.querySelectorAll('.rw-audio-bars span').forEach(s => s.style.height = '4px');
+}
+
+// ── Live transcript helpers ───────────────────────────────────
+function appendTranscriptLine(text) {
+  const area = document.getElementById('transcriptLines');
+  const div  = document.createElement('div');
+  div.className  = 'rw-transcript-line new-line';
+  div.textContent = text;
+  area.appendChild(div);
+  area.scrollTop = area.scrollHeight;
+  setTimeout(() => div.classList.remove('new-line'), 400);
+  // hide "Listening…" placeholder once we have real text
+  document.getElementById('listenState').style.display = 'none';
+}
+
+function setStatusText(text) {
+  document.getElementById('statusText').textContent = text;
+}
+
+// ── Chunk recording & Whisper transcription ───────────────────
+function startChunk() {
+  if (!recording || !micStream) return;
+  audioChunks = [];
+
+  // pick the best supported mime type
+  const mimeType = MediaRecorder.isTypeSupported('audio/webm;codecs=opus')
+    ? 'audio/webm;codecs=opus'
+    : MediaRecorder.isTypeSupported('audio/webm')
+      ? 'audio/webm'
+      : '';
+
+  try {
+    mediaRecorder = mimeType
+      ? new MediaRecorder(micStream, { mimeType })
+      : new MediaRecorder(micStream);
+  } catch {
+    mediaRecorder = new MediaRecorder(micStream);
+  }
+
+  mediaRecorder.ondataavailable = (e) => {
+    if (e.data && e.data.size > 0) audioChunks.push(e.data);
+  };
+
+  mediaRecorder.onstop = async () => {
+    if (audioChunks.length === 0) {
+      if (recording) startChunk();
+      return;
+    }
+    const blob = new Blob(audioChunks, { type: mediaRecorder.mimeType || 'audio/webm' });
+    await sendToWhisper(blob);
+    if (recording) startChunk(); // start next chunk automatically
+  };
+
+  mediaRecorder.start();
+
+  // schedule end of this chunk
+  chunkTimeout = setTimeout(() => {
+    if (mediaRecorder && mediaRecorder.state === 'recording') {
+      mediaRecorder.stop();
+    }
+  }, CHUNK_DURATION);
+}
+
+async function sendToWhisper(blob) {
+  // Read the currently selected model label and send it to Flask
+  const modelLabel = document.getElementById('modelLabel').textContent
+    .replace('Model: ', '').trim(); // e.g. "Whisper Large v3"
+  setStatusText(`Transcribing with ${modelLabel}…`);
+  const formData = new FormData();
+  formData.append('audio', blob, 'chunk.webm');
+  formData.append('model', modelLabel); // Flask maps this to a Whisper model id
+
+  try {
+    const resp = await fetch(`${FLASK_URL}/transcribe`, {
+      method: 'POST',
+      body: formData,
+    });
+    if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+    const data = await resp.json();
+    console.log('[MeetBuddy] Whisper response:', data);
+    if (data.text && data.text.trim()) {
+      appendTranscriptLine(data.text.trim());
+    } else {
+      appendTranscriptLine('[No speech detected in this chunk]');
+    }
+  } catch (err) {
+    console.error('[MeetBuddy] Whisper error:', err);
+    appendTranscriptLine('[Transcription error — is the Flask server running?]');
+  } finally {
+    setStatusText(recording ? 'Recording' : 'Ready to record');
+  }
+}
+
+// ── Main record toggle ────────────────────────────────────────────
+function toggleRecord() {
+  if (!recording) {
+    startRecording();
+  } else {
+    stopRecording();
+  }
+}
+
+async function startRecording() {
+  // request mic access first
+  try {
+    micStream = await navigator.mediaDevices.getUserMedia({ audio: true, video: false });
+  } catch (err) {
+    alert('Microphone access was denied.\nPlease allow microphone access and try again.');
+    return;
+  }
+
+  recording = true; paused = false;
+  document.getElementById('recDot').style.backgroundColor = '#e53935';
+  setStatusText('Recording');
+  document.getElementById('statusBar').classList.add('rw-active-status');
+  document.getElementById('recordInner').style.borderRadius = '4px';
+  document.getElementById('recordInner').style.transform = 'scale(0.65)';
+  document.getElementById('pauseBtn').disabled = false;
+  document.getElementById('listenState').style.display = 'flex';
+  document.getElementById('listenTitle').textContent = 'Listening for speech…';
+  document.getElementById('listenSub').textContent = 'Speak — Whisper will transcribe every 15 s';
+  document.getElementById('pulseDot').classList.add('pulsing');
+  document.getElementById('transcriptLines').innerHTML = '';
+
+  startTimer();
+  startBars();
+  startChunk(); // begin first 15-second recording chunk
+}
+
+function stopRecording() {
+  if (!recording) return;
+  recording = false; paused = false;
+
+  clearTimeout(chunkTimeout);
+  if (mediaRecorder && mediaRecorder.state !== 'inactive') {
+    mediaRecorder.stop(); // will trigger onstop → sendToWhisper for the final chunk
+  }
+  if (micStream) {
+    micStream.getTracks().forEach(t => t.stop());
+    micStream = null;
+  }
+
+  document.getElementById('recDot').style.backgroundColor = 'transparent';
+  setStatusText('Processing final chunk…');
+  document.getElementById('statusBar').classList.remove('rw-active-status');
+  document.getElementById('recordInner').style.borderRadius = '50%';
+  document.getElementById('recordInner').style.transform = 'scale(1)';
+  document.getElementById('pauseBtn').disabled = true;
+  document.getElementById('pulseDot').classList.remove('pulsing');
+
+  // Hide placeholder immediately if transcript lines already exist
+  const hasLines = document.getElementById('transcriptLines').children.length > 0;
+  if (hasLines) {
+    document.getElementById('listenState').style.display = 'none';
+  } else {
+    document.getElementById('listenTitle').textContent = 'Processing…';
+    document.getElementById('listenSub').textContent = 'Whisper is transcribing your audio';
+  }
+  resetTimer();
+  stopBars();
+}
+
+function togglePause() {
+  if (!recording) return;
+  paused = !paused;
+  const btn = document.getElementById('pauseBtn');
+  btn.innerHTML = paused ? '&#9654;' : '&#10074;&#10074;';
+  btn.title = paused ? 'Resume' : 'Pause';
+  setStatusText(paused ? 'Paused' : 'Recording');
+  document.getElementById('pulseDot').classList.toggle('pulsing', !paused);
+
+  if (mediaRecorder) {
+    if (paused && mediaRecorder.state === 'recording') {
+      mediaRecorder.pause();
+    } else if (!paused && mediaRecorder.state === 'paused') {
+      mediaRecorder.resume();
+    }
+  }
+}
+</script>
+
+</body>
+</html>
